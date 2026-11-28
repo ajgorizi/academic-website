@@ -89,3 +89,25 @@ section img:hover, main img:hover{transform:scale(1.02);box-shadow:0 0 0 1px rgb
   .fx-aurora i{animation:none}
   .card,.btn,section img,main img{transition:none}
 }
+
+/* ---- 45 second audio summary player ---- */
+.fx-audio{max-width:1040px;margin:18px auto 0;padding:14px 18px;display:grid;grid-template-columns:auto 1fr;gap:6px 16px;align-items:center;border:1px solid var(--color-divider);border-radius:16px;background:rgba(255,255,255,.045);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 0 28px rgba(138,108,255,.14)}
+@media (max-width:1072px){.fx-audio{margin-left:16px;margin-right:16px}}
+.fx-play{appearance:none;border:0;cursor:pointer;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;color:#fff;background:var(--color-accent);box-shadow:0 0 20px rgba(255,95,162,.5);transition:transform .2s,box-shadow .2s}
+.fx-play:hover{transform:scale(1.06);box-shadow:0 0 32px rgba(255,95,162,.75)}
+.fx-play svg{width:26px;height:26px}
+.fx-play .i-pause{display:none}
+.fx-audio.is-playing .i-play{display:none}
+.fx-audio.is-playing .i-pause{display:block}
+.fx-audio.is-playing .fx-play{animation:fx-pulse 1.6s ease-in-out infinite}
+@keyframes fx-pulse{50%{box-shadow:0 0 36px rgba(255,95,162,.85)}}
+.fx-audio-main{min-width:0}
+.fx-audio-title{font-family:var(--font-heading);font-weight:800;font-size:17px;line-height:1.2;margin-bottom:8px}
+.fx-audio-bar{position:relative;height:8px;border-radius:999px;background:rgba(255,255,255,.14);cursor:pointer;overflow:hidden}
+.fx-audio-bar i{position:absolute;inset:0;transform-origin:0 50%;transform:scaleX(0);border-radius:999px;background:linear-gradient(90deg,#45D9F5,#8A6CFF,#FF5FA2)}
+.fx-audio-bar:focus-visible{outline:2px solid var(--color-accent-2);outline-offset:3px}
+.fx-audio-meta{display:flex;justify-content:space-between;gap:12px;margin-top:6px;font-size:12.5px;color:rgba(238,233,243,.62);font-variant-numeric:tabular-nums}
+.fx-transcript{grid-column:1 / -1;font-size:14px}
+.fx-transcript summary{cursor:pointer;color:var(--color-accent-2);width:max-content}
+.fx-transcript p{margin:10px 0 0;line-height:1.6;color:rgba(238,233,243,.85);max-width:70ch}
+@media (prefers-reduced-motion:reduce){.fx-audio.is-playing .fx-play{animation:none}}
