@@ -13,7 +13,7 @@
       if (!e.isIntersecting) return;
       co.unobserve(e.target); counted = true;
       e.target.classList.add('in');
-      e.target.querySelectorAll('b').forEach(function(b){
+      e.target.querySelectorAll('b[data-n]').forEach(function(b){
         var end = +b.dataset.n, suf = b.dataset.s || '', start = end > 1000 ? end - 30 : 0, t0 = null;
         if (reduce){ b.textContent = end + suf; return; }
         (function step(t){ if (!t0) t0 = t; var k = Math.min((t - t0) / 1500, 1), v = Math.round(start + (end - start) * (1 - Math.pow(1 - k, 3))); b.textContent = v + (k === 1 ? suf : ''); if (k < 1) requestAnimationFrame(step); })(performance.now());
@@ -42,8 +42,8 @@
         '<div><b data-n="20" data-s="+">0</b><span>conference presentations</span></div>' +
         '<div><b data-n="7">0</b><span>publications</span></div>' +
         '<div><b data-n="268">0</b><span>Google Scholar citations</span><em>as of Sep 2026</em></div>' +
-        '<div><b data-n="2026">0</b><span>PhD completion year</span></div>';
-      if (counted){ stats.classList.add('in'); stats.querySelectorAll('b').forEach(function(b){ b.textContent = b.dataset.n + (b.dataset.s || ''); }); }
+        '<div><b>PhD</b><span>in progress</span></div>';
+      if (counted){ stats.classList.add('in'); stats.querySelectorAll('b[data-n]').forEach(function(b){ b.textContent = b.dataset.n + (b.dataset.s || ''); }); }
       else co.observe(stats);
     }
     if (stats.previousElementSibling !== hero) hero.insertAdjacentElement('afterend', stats);
