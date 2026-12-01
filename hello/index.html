@@ -156,10 +156,10 @@ h2{font-family:var(--display);font-weight:800;font-size:clamp(2.4rem,7vw,5rem);l
 .beat-note{display:block;margin-top:10px;font-size:.88rem;color:var(--muted)}
 
 /* photos */
-.photos{display:grid;grid-template-columns:800fr 562fr;gap:clamp(16px,3vw,32px);align-items:center;perspective:1000px}
+.photos{display:grid;grid-template-columns:minmax(0,420px);justify-content:center;gap:clamp(16px,3vw,32px);align-items:center;perspective:1000px}
 .photo{border-radius:16px;overflow:hidden;border:2px solid rgba(255,255,255,.14)}
 .photo:nth-child(1){box-shadow:0 0 50px rgba(34,228,255,.35)}
-.photo:nth-child(2){box-shadow:0 0 50px rgba(255,46,136,.4);margin-top:clamp(0px,8vw,90px)}
+.photo:nth-child(1){box-shadow:0 0 50px rgba(255,46,136,.4)}
 .photo img{width:100%;height:auto}
 
 /* say hello */
@@ -320,10 +320,9 @@ body.beating .eq span{animation-duration:.25s}
 
   <section class="block">
     <div class="wrap">
-      <div class="head rv up"><span class="label">04 · Photos</span><h2>A few more photos</h2></div>
+      <div class="head rv up"><span class="label">04 · Photos</span><h2>One more photo</h2></div>
       <div class="photos">
-        <div class="photo rv left"><img src="park.jpg" alt="Amirsalar in a navy suit and white sunglasses on a sunny lawn, a gold dome behind him"></div>
-        <div class="photo rv right"><img src="me.jpg" alt="Amirsalar in a white shirt and green tie"></div>
+        <div class="photo rv zoom"><img src="me.jpg" alt="Amirsalar in a white shirt and green tie"></div>
       </div>
     </div>
   </section>
