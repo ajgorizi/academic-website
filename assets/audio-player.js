@@ -6,7 +6,7 @@
     "file": "./assets/audio/research-summary.mp3",
     "title": "My research in 45 seconds",
     "seconds": 46,
-    "text": "I study how organizations and industries change as they go digital and pursue sustainability. My dissertation asks what happens after firms make commitments to three groups: their managers, local communities, and society. One paper looks at how limits on shareholder power shape managers' identification with their firm. Another studies contracts between multinational resource companies and nearby communities. The third asks why firms join the United Nations Global Compact. I also have working papers on digital newspapers, large language models, and geopolitical shocks. My earlier work on sustainable transportation has been cited in United Nations reports."
+    "text": "I study how organizations and organizational actors manage their relationships with stakeholders during transformational changes, such as digital transformation and sustainability transitions. My dissertation looks at what follows when firms make commitments to three groups: their managers, local communities, and society. One paper asks how limits on shareholder power shape managers' identification with their firm. Another studies contracts between multinational resource companies and nearby communities. The third asks why firms join the United Nations Global Compact. I also have working papers on digital newspapers, large language models, and geopolitical shocks."
   },
   "teaching": {
     "file": "./assets/audio/teaching-summary.mp3",
