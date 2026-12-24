@@ -39,7 +39,7 @@
     if (!stats){
       stats = document.createElement('div'); stats.className = 'fx-stats';
       stats.innerHTML =
-        '<div><b data-n="20" data-s="+">0</b><span>conference presentations</span></div>' +
+        '<div><b data-n="30" data-s="+">0</b><span>conference presentations</span></div>' +
         '<div><b data-n="7">0</b><span>publications</span></div>' +
         '<div><b data-n="274">0</b><span>Google Scholar citations</span><em>as of Dec 2026</em></div>' +
         '<div><b data-n="4">0</b><span>h-index</span><em>Google Scholar</em></div>' +
