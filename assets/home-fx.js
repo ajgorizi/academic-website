@@ -41,7 +41,7 @@
       stats.innerHTML =
         '<div><b data-n="20" data-s="+">0</b><span>conference presentations</span></div>' +
         '<div><b data-n="7">0</b><span>publications</span></div>' +
-        '<div><b data-n="268">0</b><span>Google Scholar citations</span><em>as of Sep 2026</em></div>' +
+        '<div><b data-n="274">0</b><span>Google Scholar citations</span><em>as of Dec 2026</em></div>' +
         '<div><b>PhD</b><span>in progress</span></div>';
       if (counted){ stats.classList.add('in'); stats.querySelectorAll('b[data-n]').forEach(function(b){ b.textContent = b.dataset.n + (b.dataset.s || ''); }); }
       else co.observe(stats);
